@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucky</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #161616;
+      --muted: #555555;
+      --border: #e0e0e0;
+      --accent: #d9006c;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0e10;
+        --text: #ededed;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --accent: #ff2e93;
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      color-scheme: light dark;
+    }
+
+    body {
+      margin: 0;
+      padding: clamp(1.5rem, 5vw, 3.5rem) clamp(1.25rem, 5vw, 2.5rem);
+      max-width: 42rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      padding-bottom: 1.5rem;
+    }
+
+    .photo:not([hidden]) {
+      display: block;
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    section {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 0;
+    }
+
+    h2 {
+      margin: 0 0 0.85rem 0;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    dl {
+      margin: 0;
+    }
+
+    dt {
+      font-weight: 600;
+    }
+
+    dd {
+      margin: 0.15rem 0 0 0;
+      overflow-wrap: anywhere;
+    }
+
+    dd + dt {
+      margin-top: 0.9rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
+      text-decoration-thickness: 1px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img class="photo" src="photo.jpg" alt="Lucky" width="64" height="64" hidden onload="this.removeAttribute('hidden')" onerror="this.remove()">
+    <h1>Lucky</h1>
+  </header>
+
+  <main>
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <dl>
+        <dt>City</dt>
+        <dd>Mysore</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="work-heading">
+      <h2 id="work-heading">Work</h2>
+      <dl>
+        <dt>Study or work</dt>
+        <dd>GSSS IETW</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <dl>
+        <dt>Community Tool Management System</dt>
+        <dd>A digital platform to borrow tools.</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <dl>
+        <dt>Email</dt>
+        <dd><a href="mailto:lakshmicharithaj9@gmail.com">lakshmicharithaj9@gmail.com</a></dd>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
